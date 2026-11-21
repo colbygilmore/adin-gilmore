@@ -63,10 +63,19 @@ a {
 }
 
 .site-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
   font-size: clamp(1.5rem, 2.5vw, 1.8rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   text-decoration: none;
+}
+
+.site-logo {
+  width: auto;
+  height: 2.75rem;
+  display: block;
 }
 
 .menu-toggle {
@@ -381,6 +390,10 @@ h1 {
 @media (max-width: 759px) {
   .site-header {
     min-height: 4.5rem;
+  }
+
+  .site-logo {
+    height: 2.25rem;
   }
 
   .hero {

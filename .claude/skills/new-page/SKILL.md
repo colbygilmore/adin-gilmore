@@ -26,7 +26,7 @@ Use a short, lowercase, hyphenated slug (`/press-kit`, not `/PressKit`).
 - `<meta charset>`, `<meta name="viewport">`, `<meta name="theme-color" content="#0f0f0f">`
 - `<link rel="stylesheet" href="/styles.css">` and `<script src="/script.js" defer></script>`
 - The skip link: `<a class="skip-link" href="#content">Skip to content</a>`
-- The whole `<header class="site-header">` block: the site name, the menu toggle button with its three `<span>`s and ARIA attributes, and the `<nav class="primary-navigation" id="primary-navigation">`. `script.js` finds these by class and id, so renaming them breaks the mobile menu.
+- The whole `<header class="site-header">` block: the site name link (which holds the logo `<img class="site-logo" src="/photos/adinGilmore_logo_transparent.png" alt="" width="332" height="280">` followed by `<span>Adin Gilmore</span>`), the menu toggle button with its three `<span>`s and ARIA attributes, and the `<nav class="primary-navigation" id="primary-navigation">`. `script.js` finds these by class and id, so renaming them breaks the mobile menu.
 - `<main id="content">`, because the skip link targets it
 - The whole `<footer class="site-footer">` block, including `<span id="current-year">`
 
@@ -63,6 +63,6 @@ Match the existing system:
 
 ## Before you finish
 
-1. Open the new file next to `public/index.html` and compare the head, header and footer. They should match line for line apart from the per-page changes above.
+1. Open the new file next to `public/index.html` and compare the head, header and footer. They should match line for line apart from the per-page changes above. In particular, check that the header logo is present and uses `/photos/adinGilmore_logo_transparent.png`. Don't use `adinGilmore_logo.png`, which has a checkerboard baked into the image and shows as a gray box.
 2. Confirm that every HTML file has the same nav links, and that each page marks only its own link with `aria-current`.
 3. Tell the user the URL to visit (e.g. `/about`) and list any placeholder content they need to replace.
