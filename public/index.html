@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Music that stirs the soul, provokes the mind, and moves the heart. Discover Adin Gilmore."
+    />
+    <meta name="theme-color" content="#0f0f0f" />
+    <title>Adin Gilmore | Music that moves</title>
+    <link rel="preload" as="image" href="/photos/adinGilmore_homepage.webp" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <a class="site-name" href="/" aria-label="Adin Gilmore home">Adin Gilmore</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main menu">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image">
+          <img
+            src="/photos/adinGilmore_homepage.webp"
+            alt="Adin Gilmore conducting musicians on stage"
+            width="768"
+            height="1024"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Composer · Conductor · Musician</p>
+          <h1 id="hero-title">“A contemporary style unlike any other!”</h1>
+          <span class="accent-rule" aria-hidden="true"></span>
+          <p class="hero-description">
+            Music that stirs the soul, provokes the mind, and moves the heart.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://www.agmstudios.net">
+              Browse Music
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="/about">About Me</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="current-year">2026</span> Adin Gilmore</span>
+      <a href="/contact">Get in touch</a>
+    </footer>
+  </body>
+</html>
