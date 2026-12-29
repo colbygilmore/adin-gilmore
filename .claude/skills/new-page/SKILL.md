@@ -48,6 +48,16 @@ If the new page should appear in the menu, add its link to the `<nav>` in **ever
 - Wrap content in `<section>`s inside `<main>`.
 - Images get real `alt` text, plus `width` and `height` attributes to avoid layout shift. Photos live in `public/photos/`, and `.webp` is preferred.
 - Reuse existing classes where they fit: `.eyebrow` (small uppercase label), `.accent-rule` (short divider), `.button .button-primary` / `.button .button-secondary`, and `.hero` / `.hero-image` / `.hero-copy` for an image-beside-text layout.
+- A "Browse Music" button always uses this exact markup, the same as on the homepage and About page. It is the primary button, it links to Adin's music site, and the icon is the ♫ music symbol (not an arrow):
+
+  ```html
+  <a class="button button-primary" href="https://www.agmstudios.net">
+    Browse Music
+    <span class="button-arrow" aria-hidden="true">♫</span>
+  </a>
+  ```
+
+  Keep the `button-arrow` class, since that is what styles the icon in `styles.css`, even though the icon is no longer an arrow.
 - If you don't have the real page copy, use obviously placeholder text (e.g. "[Bio paragraph goes here]") rather than inventing facts about Adin, and tell the user what needs filling in.
 
 ## Styling new content

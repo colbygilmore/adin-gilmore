@@ -309,9 +309,43 @@ h1 {
   margin: 0 0 1.1rem;
 }
 
+.about-bio h2 {
+  margin: 2.25rem 0 0.21rem;
+  color: #fff;
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.about-bio em {
+  color: #fff;
+}
+
 .about-bio strong {
   color: #fff;
   font-weight: 700;
+}
+
+.about-divider {
+  clear: both; /* always spans the full width, below the photo */
+  margin: 2.5rem 0 0;
+  border: 0;
+  border-top: 1px solid rgb(255 255 255 / 12%);
+}
+
+.about-glance {
+  margin: 0 0 1.1rem;
+  padding-left: 1.25rem;
+}
+
+.about-glance li {
+  margin-bottom: 0.6rem;
+  padding-left: 0.25rem;
+}
+
+.about-glance li::marker {
+  color: var(--muted);
 }
 
 .about-photo {
