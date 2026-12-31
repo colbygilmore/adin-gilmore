@@ -44,6 +44,17 @@ If the new page should appear in the menu, add its link to the `<nav>` in **ever
 
 ## Page content and headings
 
+- Every page opens with the same small label directly above its `<h1>`, with this exact text, so the top of each page looks the same:
+
+  ```html
+  <section class="page-intro" aria-labelledby="PAGE-title">
+    <p class="eyebrow">Composer · Conductor · Musician</p>
+    <h1 id="PAGE-title">Page heading</h1>
+    <span class="accent-rule" aria-hidden="true"></span>
+    ...
+  ```
+
+  Don't replace the text with a page-specific label (such as "Get in touch"); it stays "Composer · Conductor · Musician" on every page. The `·` is a middle dot with a space on each side.
 - Use one `<h1>` per page. Give it an `id` and point the section at it with `aria-labelledby`, as the homepage hero does.
 - Wrap content in `<section>`s inside `<main>`.
 - Images get real `alt` text, plus `width` and `height` attributes to avoid layout shift. Photos live in `public/photos/`, and `.webp` is preferred.
@@ -74,5 +85,6 @@ Match the existing system:
 ## Before you finish
 
 1. Open the new file next to `public/index.html` and compare the head, header and footer. They should match line for line apart from the per-page changes above. In particular, check that the header logo is present and uses `/photos/adinGilmore_logo_transparent.png`. Don't use `adinGilmore_logo.png`, which has a checkerboard baked into the image and shows as a gray box.
-2. Confirm that every HTML file has the same nav links, and that each page marks only its own link with `aria-current`.
-3. Tell the user the URL to visit (e.g. `/about`) and list any placeholder content they need to replace.
+2. Check that the "Composer · Conductor · Musician" label sits directly above the `<h1>`.
+3. Confirm that every HTML file has the same nav links, and that each page marks only its own link with `aria-current`.
+4. Tell the user the URL to visit (e.g. `/about`) and list any placeholder content they need to replace.
