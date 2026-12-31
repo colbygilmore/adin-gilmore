@@ -50,13 +50,17 @@ if (contactForm) {
     }
   };
 
+  // The browser's own email check accepts incomplete addresses like "name@gmail",
+  // so also require a dot and an ending of 2+ letters after the @ ("name@gmail.com").
+  const completeEmail = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[a-z]{2,}$/i;
+
   const validateField = ({ input, message }) => {
     const value = input.value.trim();
     if (!value) {
       setFieldError(input, message);
       return false;
     }
-    if (input.type === "email" && !input.validity.valid) {
+    if (input.type === "email" && (!input.validity.valid || !completeEmail.test(value))) {
       setFieldError(input, "Please enter a valid email address, like name@example.com.");
       return false;
     }
